@@ -168,7 +168,7 @@ async def roast_command(interaction: discord.Interaction, user: discord.User = N
 @client.tree.command(name="Fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
-async def creatorfact_command(interaction: discord.Interaction):
+async def fandom_command(interaction: discord.Interaction):
     facts = [
         "Hello! i'm verity. your personal Helper friend! ask me anything, i Know everything!",
         "Who shines brighter than the Sun? It's Dandy! It’s Dandy! Hey!",
@@ -183,7 +183,7 @@ async def creatorfact_command(interaction: discord.Interaction):
         "My little Pony, My little pony. AaaAaaAaaA~~~",
         "You already know the deal, Number 75."
     ]
-    await interaction.response.send_message(random.choice(fandoms))
+    await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
     threading.Thread(target=run_web, daemon=True).start()
