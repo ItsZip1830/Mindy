@@ -43,6 +43,28 @@ async def hi_command(interaction: discord.Interaction):
 async def ploudy_command(interaction: discord.Interaction):
     await interaction.response.send_message("I'm here my fella's!")
 
+@client.tree.command(name="sciencefact", description="Share a fun science fact from Ploudy")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
+async def sciencefact_command(interaction: discord.Interaction):
+    facts = [
+        "Ploudy : Funfact : Sun gas is Helium and Hidrogen! Becareful burning there!",
+        "Ploudy : Funfact : Earth gas is Oxygen and Nitrogen! Happy Breathing!",
+        "Ploudy : Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P"
+    ]
+    await interaction.response.send_message(random.choice(facts))
+
+@client.tree.command(name="creatorfact", description="Share a fun fact about the creator from Ploudy")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
+async def creatorfact_command(interaction: discord.Interaction):
+    facts = [
+        "Ploudy : they were a non-binary!",
+        "Ploudy : They had a Z initial!",
+        "Ploudy : They were a C4TMUN1ST"
+    ]
+    await interaction.response.send_message(random.choice(facts))
+
 @client.tree.command(name="8ball", description="Ask the magic 8-ball a question")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
