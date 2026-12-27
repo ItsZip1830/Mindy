@@ -86,7 +86,7 @@ async def creatorfact_command(interaction: discord.Interaction):
         "Zippy Can't pvp! thats why they liked Flamefrags!",
         "Zippy is a psycho",
         "Zippy hates meeting stranger! ew, ew, ew!!!",
-        "Zippy is a bit OBSESSED on flamefrags. do not tell them!",
+        "Zippy likes helping!",
         "Zippy always dreamed on they sleep that they met flamefrags and get his signature!!"
     ]
     await interaction.response.send_message(random.choice(facts))
@@ -164,6 +164,26 @@ async def roast_command(interaction: discord.Interaction, user: discord.User = N
         f"{target.mention}, I'd agree with you, but then we'd both be wrong."
     ]
     await interaction.response.send_message(random.choice(roasts))
+
+@client.tree.command(name="Fandom", description="i mean.. its a.. fandom?")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
+async def creatorfact_command(interaction: discord.Interaction):
+    facts = [
+        "Hello! i'm verity. your personal Helper friend! ask me anything, i Know everything!",
+        "Who shines brighter than the Sun? It's Dandy! It’s Dandy! Hey!",
+        "The Unstable SMP is the Biggest Hardcore Minecraft Server in the world, with tens of thousands of players online at any given moment. However, on Unstable, you only have one life.",
+        "I know imitation is the best form of flattery, but uh-… whatever, put down a sentry here.",
+        "I need Iron blocks! i'm out of bricks-... I don't wanna serounded by lava!",
+        "Tell me, tell me, please Is this what I think or is it just me? Don't wake me up from this sweet little dream Where we'll be together, forever We're never gonna be apart!",
+        "Can't wait to meet you! to join the animatronic family!",
+        "*Insert epic opening* Boboiboy galax- nah, my creator known better than embarras themself!",
+        "Avery, whats in your inventory?",
+        "*an Imperfectness..?* i'm trying, I'M TRYING, **I'M TRYING!** - do not ask '-'",
+        "My little Pony, My little pony. AaaAaaAaaA~~~",
+        "You already know the deal, Number 75."
+         ]
+    await interaction.response.send_message(random.choice(fandoms))
 
 if __name__ == "__main__":
     threading.Thread(target=run_web, daemon=True).start()
