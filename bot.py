@@ -48,9 +48,9 @@ async def ploudy_command(interaction: discord.Interaction):
 @app_commands.allowed_installs(guilds=True, users=True)
 async def sciencefact_command(interaction: discord.Interaction):
     facts = [
-        "Ploudy : Funfact : Sun gas is Helium and Hidrogen! Becareful burning there!",
-        "Ploudy : Funfact : Earth gas is Oxygen and Nitrogen! Happy Breathing!",
-        "Ploudy : Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P"
+        "Funfact : Sun gas is Helium and Hidrogen! Becareful burning there!",
+        "Funfact : Earth gas is Oxygen and Nitrogen! Happy Breathing!",
+        "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P"
     ]
     await interaction.response.send_message(random.choice(facts))
 
@@ -59,9 +59,30 @@ async def sciencefact_command(interaction: discord.Interaction):
 @app_commands.allowed_installs(guilds=True, users=True)
 async def creatorfact_command(interaction: discord.Interaction):
     facts = [
-        "Ploudy : they were a non-binary!",
-        "Ploudy : They had a Z initial!",
-        "Ploudy : They were a C4TMUN1ST"
+        "Zippy is the most helpfull person i've ever seen!",
+        "Zippy is a bestfried of Finnn or should i call *sydney*?",
+        "Zippy likes dinosaurs! especially the cute Quetzalqoatlus!"
+        "Zippy does not stand a arguement.. please do not force them.."
+        "Zippy is a kind hearted one! but corrupted by verbal bullying.."
+        "Zippy deeply trust their friend! especially when they help them!"
+        "Zippy name is actually ispirated by Fundamental Paper Education character named 'Zip'!"
+        "Zippy loves making funfact and making a storyline! how lovely creator!"
+        "Zippy is more like a bot! thats why they keep updating!"
+        "Zippy favorite flower is Geranium! and the color is blue!"
+        "Never ask 'what happend after you got banned from dreamland' to zippy.."
+        "Zippy favortie animal is a crow, chicken, parrot, and tiger!"
+        "Zippy always think that SquareOne is a fandom"
+        "Zippy loves the color orange,green, yellow, and red! :D"
+        "Zippy is a muslim! but they respect other religion event!"
+        "Hawari is one of Zippy friend! he notice first when zippy is crying.."
+        "Zippy fictional parent is three! black is for Mr.Specky, yellow triangle is for Mr.Triangle, and soft yellow is for Mrs.Goofie!"
+        "Zippy likes Flamefrags!"
+        "Zippy does not have minecraft yet, but soon enough they will have one!"
+        "Zippy want to meet Flamefrags! they just couldn't stand a conversation! >_<"
+        "C4TMUN1ST Base on Zippy mind is at a snow tundra!"
+        "The reason why Zippy make a fact that geranium grow on snow is because they last met Helper on a snowy biome.."
+        "Zippy is AroAce! and they does not like romantic or sexual attraction!"
+        "Zippu hates people outside. never ask why."
     ]
     await interaction.response.send_message(random.choice(facts))
 
@@ -90,6 +111,8 @@ async def joke_command(interaction: discord.Interaction):
         "Why did the scarecrow win an award? Because he was outstanding in his field!",
         "What do you call a fake noodle? An impasta!",
         "Why don't skeletons fight each other? They don't have the guts."
+        "Why does the ant doesn't go sick? Because they had a *Ant*iBody!"
+        "Why does the chicken cross the road? To get to the other side!"
     ]
     await interaction.response.send_message(random.choice(jokes))
 
