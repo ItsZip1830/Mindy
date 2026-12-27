@@ -182,7 +182,7 @@ async def creatorfact_command(interaction: discord.Interaction):
         "*an Imperfectness..?* i'm trying, I'M TRYING, **I'M TRYING!** - do not ask '-'",
         "My little Pony, My little pony. AaaAaaAaaA~~~",
         "You already know the deal, Number 75."
-         ]
+    ]
     await interaction.response.send_message(random.choice(fandoms))
 
 if __name__ == "__main__":
