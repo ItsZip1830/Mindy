@@ -1,4 +1,5 @@
 import os
+import random
 import threading
 import discord
 from discord import app_commands
@@ -31,8 +32,70 @@ async def on_ready():
 
 @client.tree.command(name="hi", description="Says hi back to you")
 async def hi_command(interaction: discord.Interaction):
-    await interaction.response.send_message("Hi!")
+    await interaction.response.send_message("I'm here my fella's!")
 
-if __name__ == "__main__":
-    threading.Thread(target=run_web, daemon=True).start()
-    client.run(os.environ.get("DISCORD_TOKEN"))
+@client.tree.command(name="ploudy", description="Summon Ploudy")
+async def ploudy_command(interaction: discord.Interaction):
+    await interaction.response.send_message("I'm here my fella's!")
+
+@client.tree.command(name="8ball", description="Ask the magic 8-ball a question")
+async def eightball_command(interaction: discord.Interaction, question: str):
+    responses = [
+        "It is certain.",
+        "Without a doubt.",
+        "Yes, definitely.",
+        "Ask again later.",
+        "Better not tell you now.",
+        "Don't count on it.",
+        "My sources say no.",
+        "Very doubtful."
+    ]
+    await interaction.response.send_message(f"**Question:** {question}\n**Answer:** {random.choice(responses)}")
+
+@client.tree.command(name="joke", description="Tell a random joke")
+async def joke_command(interaction: discord.Interaction):
+    jokes = [
+        "Why don't scientists trust atoms? Because they make up everything!",
+        "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "What do you call a fake noodle? An impasta!",
+        "Why don't skeletons fight each other? They don't have the guts."
+    ]
+    await interaction.response.send_message(random.choice(jokes))
+
+@client.tree.command(name="rps", description="Play Rock, Paper, Scissors against the bot")
+@app_commands.choices(choice=[
+    app_commands.Choice(name="Rock", value="rock"),
+    app_commands.Choice(name="Paper", value="paper"),
+    app_commands.Choice(name="Scissors", value="scissors")
+])
+async def rps_command(interaction: discord.Interaction, choice: app_commands.Choice[str]):
+    bot_choice = random.choice(["rock", "paper", "scissors"])
+    user_choice = choice.value
+    if user_choice == bot_choice:
+        outcome = "It's a tie!"
+    elif (user_choice == "rock" and bot_choice == "scissors") or \
+         (user_choice == "paper" and bot_choice == "rock") or \
+         (user_choice == "scissors" and bot_choice == "paper"):
+        outcome = "You win!"
+    else:
+        outcome = "I win!"
+    await interaction.response.send_message(f"You chose **{user_choice}**, I chose **{bot_choice}**. {outcome}")
+
+@client.tree.command(name="roll", description="Roll a dice")
+async def roll_command(interaction: discord.Interaction, sides: int = 6):
+    if sides < 2:
+        await interaction.response.send_message("Please pick at least 2 sides.")
+        return
+    result = random.randint(1, sides)
+    await interaction.response.send_message(f"You rolled a **{result}** (1-{sides})!")
+
+@client.tree.command(name="roast", description="Send a playful roast to someone")
+async def roast_command(interaction: discord.Interaction, member: discord.Member = None):
+    target = member or interaction.user
+    roasts = [
+        f"{target.mention}, you're the reason the gene pool needs a lifeguard.",
+        f"{target.mention}, if I wanted to kill myself I'd climb your ego and jump to your IQ.",
+        f"{target.mention}, you bring everyone so much joy... when you leave the room.",
+        f"{target.mention}, I'd agree with you, but then we'd both be wrong."
+    ]
+... (6 lines left)
