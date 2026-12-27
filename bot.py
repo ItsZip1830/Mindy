@@ -82,7 +82,12 @@ async def creatorfact_command(interaction: discord.Interaction):
         "C4TMUN1ST Base on Zippy mind is at a snow tundra!",
         "The reason why Zippy make a fact that geranium grow on snow is because they last met Helper on a snowy biome..",
         "Zippy is AroAce! and they does not like romantic or sexual attraction!",
-        "Zippu hates people outside. never ask why."
+        "Zippy hates people outside. never ask why.",
+        "Zippy Can't pvp! thats why they liked Flamefrags!",
+        "Zippy is a psycho",
+        "Zippy hates meeting stranger! ew, ew, ew!!!",
+        "Zippy is a bit OBSESSED on flamefrags. do not tell them!",
+        "Zippy always dreamed on they sleep that they met flamefrags and get his signature!!"
     ]
     await interaction.response.send_message(random.choice(facts))
 
