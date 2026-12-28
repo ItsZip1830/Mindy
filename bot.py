@@ -65,7 +65,7 @@ async def sciencefact_command(interaction: discord.Interaction):
         "Funfact : The ancient Roman Aqua Virgo aqueduct, built in 19 B.C., still brings water to Rome today.",
         "Funfact : Elephants, parrots, dolphins and marmosets direct distinct vocalizations at specific individuals — a behavior that might suggest they give each other names.",
         "Funfact : All five nucleobases of DNA and RNA, along with 14 of the 20 amino acids used by living organisms, have been found on asteroids.",
-        "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P"
+        "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P",
     ]
     await interaction.response.send_message(random.choice(facts))
 
