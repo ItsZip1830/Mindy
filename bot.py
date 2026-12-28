@@ -60,7 +60,6 @@ async def sciencefact_command(interaction: discord.Interaction):
         "Funfact : Hundreds of millions of years ago, a mountain range known as the Transgondwanan Supermountain may have stood as tall as Mount Everest does now.",
         "Funfact : Writing has been independently invented only around four times in human history. Some scholars think India's Indus Valley script could count as a fifth, but they'll know only once it's deciphered.",
         "Funfact : Despite being farther from the sun than Mercury is, Venus is the hottest planet in the solar system.",
-        "Funfact : The smallest transistor is about 25 nanometers ‪across.. or roughly 0.00025 the width of a human hair.",
         "Funfact : Every second, about 100 trillion neutrinos and tens to hundreds of muons pass through your body from space.",
         "Funfact : The ancient Roman Aqua Virgo aqueduct, built in 19 B.C., still brings water to Rome today.",
         "Funfact : Elephants, parrots, dolphins and marmosets direct distinct vocalizations at specific individuals — a behavior that might suggest they give each other names.",
