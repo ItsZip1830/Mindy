@@ -50,6 +50,21 @@ async def sciencefact_command(interaction: discord.Interaction):
     facts = [
         "Funfact : Sun gas is Helium and Hidrogen! Becareful burning there!",
         "Funfact : Earth gas is Oxygen and Nitrogen! Happy Breathing!",
+        "Funfact : The modern sharks we see today first emerged around 195 million years ago, during the Jurassic period!",
+        "Funfact : Cows produce a lot of methane, but as foregut fermenters, they tend to belch more than they fart. Horses, nutrias and termites are some of the animals that fart the most",
+        "Funfact : Albert Einstein maintained his disbelief in the physical existence of black holes, which were predicted for the first time by his own equations, until his death in 1955",
+        "Funfact : War injuries began appearing frequently in archaeological records after 8000 B.C., when humans started transitioning from nomadic life to permanent settlements.",
+        "Funfact : Archaeologists have found clues that Viking and Celtic women fought in battle, but some of the clearest evidence for warrior women are the Scythians of eastern Europe and Asia, who may have served as inspiration for stories of the Amazons from ancient Greek mythology.",
+        "Funfact : The largest primate was Gigantopithecus, which stood nearly 10 feet (3 m) tall and weighed around 500 pounds (230 kilograms).",
+        "Funfact : Cuttlefish send waves of color across their skin to help them hunt, which makes their shape less obvious to prey.",
+        "Funfact : Hundreds of millions of years ago, a mountain range known as the Transgondwanan Supermountain may have stood as tall as Mount Everest does now.",
+        "Funfact : Writing has been independently invented only around four times in human history. Some scholars think India's Indus Valley script could count as a fifth, but they'll know only once it's deciphered.",
+        "Funfact : Despite being farther from the sun than Mercury is, Venus is the hottest planet in the solar system.",
+        "Funfact : The smallest transistor is about 25 nanometers ‪across —‬ or roughly 0.00025 the width of a human hair.",
+        "Funfact : Every second, about 100 trillion neutrinos and tens to hundreds of muons pass through your body from space.",
+        "Funfact : The ancient Roman Aqua Virgo aqueduct, built in 19 B.C., still brings water to Rome today.",
+        "Funfact : Elephants, parrots, dolphins and marmosets direct distinct vocalizations at specific individuals — a behavior that might suggest they give each other names.",
+        "Funfact : All five nucleobases of DNA and RNA, along with 14 of the 20 amino acids used by living organisms, have been found on asteroids.",
         "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P"
     ]
     await interaction.response.send_message(random.choice(facts))
