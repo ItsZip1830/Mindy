@@ -151,45 +151,48 @@ async def joke_command(interaction: discord.Interaction):
     app_commands.Choice(name="Rock", value="rock"),
     app_commands.Choice(name="Paper", value="paper"),
     app_commands.Choice(name="Scissors", value="scissors")
-    ])
+])
 async def rps_command(interaction: discord.Interaction, choice: app_commands.Choice[str]):
     bot_choice = random.choice(["rock", "paper", "scissors"])
     user_choice = choice.value
     if user_choice == bot_choice:
-        outcome = "It's a tie!"elif (user_choice == "rock" and bot_choice == "scissors") or (user_choice == "paper" and bot_choice == "rock") or (user_choice == "scissors" and bot_choice == "paper"):
-outcome = "You win!"
-else:
-outcome = "I win!"
-await interaction.response.send_message(f"You chose {user_choice}, I chose {bot_choice}. {outcome}")
+        outcome = "It's a tie!"
+    elif (user_choice == "rock" and bot_choice == "scissors") or \
+         (user_choice == "paper" and bot_choice == "rock") or \
+         (user_choice == "scissors" and bot_choice == "paper"):
+        outcome = "You win!"
+    else:
+        outcome = "I win!"
+    await interaction.response.send_message(f"You chose {user_choice}, I chose {bot_choice}. {outcome}")
 
 @client.tree.command(name="roll", description="Roll a dice")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def roll_command(interaction: discord.Interaction, sides: int = 6):
-if sides < 2:
-await interaction.response.send_message("Please pick at least 2 sides.")
-return
-result = random.randint(1, sides)
-await interaction.response.send_message(f"You rolled a {result} (1-{sides})!")
+    if sides < 2:
+        await interaction.response.send_message("Please pick at least 2 sides.")
+        return
+    result = random.randint(1, sides)
+    await interaction.response.send_message(f"You rolled a {result} (1-{sides})!")
 
 @client.tree.command(name="roast", description="Send a playful roast to someone")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def roast_command(interaction: discord.Interaction, user: discord.User = None):
-target = user or interaction.user
-   roasts = [
+    target = user or interaction.user
+    roasts = [
         f"{target.mention}, you're the reason the gene pool needs a lifeguard.",
         f"{target.mention}, if I wanted to kill myself I'd climb your ego and jump to your IQ.",
         f"{target.mention}, you bring everyone so much joy... when you leave the room.",
         f"{target.mention}, I'd agree with you, but then we'd both be wrong."
-   ]
-   await interaction.response.send_message(random.choice(roasts))
+    ]
+    await interaction.response.send_message(random.choice(roasts))
 
 @client.tree.command(name="fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
-async def fandom_command(interaction: discord.Interaction)
-   facts = [
+async def fandom_command(interaction: discord.Interaction):
+    facts = [
         "Hello! i'm verity. your personal Helper friend! ask me anything, i Know everything!",
         "Who shines brighter than the Sun? It's Dandy! It’s Dandy! Hey!",
         "The Unstable SMP is the Biggest Hardcore Minecraft Server in the world, with tens of thousands of players online at any given moment. However, on Unstable, you only have one life.",
@@ -202,14 +205,14 @@ async def fandom_command(interaction: discord.Interaction)
         "an Imperfectness..? i'm trying, I'M TRYING, I'M TRYING! - do not ask '-'",
         "My little Pony, My little pony. AaaAaaAaaA~~~",
         "You already know the deal, Number 75."
-   ]
-   await interaction.response.send_message(random.choice(facts))
+    ]
+    await interaction.response.send_message(random.choice(facts))
 
 @client.tree.command(name="ploudyfact", description="Ploudy personal facts! '-'")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def ploudyfact_command(interaction: discord.Interaction):
-   facts = [
+    facts = [
         "Ploudy is trans gender! but prefers he/him!",
         "Ploudy is 23 years old :D and ploudy's birthday is.. 8/06!",
         "Ploudy loves dream core! :3",
@@ -229,14 +232,14 @@ async def ploudyfact_command(interaction: discord.Interaction):
         "Ploudy is 50% charity, 30% patience, and 20% Gratitude!",
         "Ploudy likes saparata! saparata is :D and Ploudy is :P!",
         "Ploudy is 173Centimeter height and 68 Kilogram!"
-   ]
-   await interaction.response.send_message(random.choice(facts))
+    ]
+    await interaction.response.send_message(random.choice(facts))
 
 @client.tree.command(name="comfort", description="some comforting word for you!")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def comfort_command(interaction: discord.Interaction):
-   facts = [
+    facts = [
         "You are strong enough to keep your sanity..",
         "its no use on remembering past, update yourself!",
         "Stay strong.",
@@ -253,8 +256,8 @@ async def comfort_command(interaction: discord.Interaction):
         "life is not forever.",
         "calm yourself..",
         "never hurt someone.. they might comeback for revenge.."
-   ]
-   await interaction.response.send_message(random.choice(facts))
+    ]
+    await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
     client.run(os.environ.get("DISCORD_TOKEN"))
