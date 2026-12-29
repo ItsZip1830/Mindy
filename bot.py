@@ -1,19 +1,7 @@
 import os
 import random
-import threading
 import discord
 from discord import app_commands
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route('/')
-def home():
-    return "Bot is running"
-
-def run_web():
-    port = int(os.environ.get("PORT", 10000))
-    app.run(host="0.0.0.0", port=port)
 
 class MyBot(discord.Client):
     def __init__(self):
@@ -188,7 +176,7 @@ async def roast_command(interaction: discord.Interaction, user: discord.User = N
         f"{target.mention}, I'd agree with you, but then we'd both be wrong."
     ]
     await interaction.response.send_message(random.choice(roasts))
-    
+
 @client.tree.command(name="fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
@@ -261,5 +249,4 @@ async def comfort_command(interaction: discord.Interaction):
     await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
-    threading.Thread(target=run_web, daemon=True).start()
     client.run(os.environ.get("DISCORD_TOKEN"))
