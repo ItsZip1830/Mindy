@@ -156,10 +156,7 @@ async def rps_command(interaction: discord.Interaction, choice: app_commands.Cho
     bot_choice = random.choice(["rock", "paper", "scissors"])
     user_choice = choice.value
     if user_choice == bot_choice:
-        outcome = "It's a tie!"
-elif (user_choice == "rock" and bot_choice == "scissors") or 
-(user_choice == "paper" and bot_choice == "rock") or 
-(user_choice == "scissors" and bot_choice == "paper"):
+        outcome = "It's a tie!"elif (user_choice == "rock" and bot_choice == "scissors") or (user_choice == "paper" and bot_choice == "rock") or (user_choice == "scissors" and bot_choice == "paper"):
 outcome = "You win!"
 else:
 outcome = "I win!"
