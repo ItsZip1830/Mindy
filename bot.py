@@ -50,6 +50,7 @@ async def sciencefact_command(interaction: discord.Interaction):
     facts = [
         "Funfact : Sun gas is Helium and Hidrogen! Becareful burning there!",
         "Funfact : Earth gas is Oxygen and Nitrogen! Happy Breathing!",
+        "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P",
         "Funfact : The modern sharks we see today first emerged around 195 million years ago, during the Jurassic period!",
         "Funfact : Cows produce a lot of methane, but as foregut fermenters, they tend to belch more than they fart. Horses, nutrias and termites are some of the animals that fart the most",
         "Funfact : Albert Einstein maintained his disbelief in the physical existence of black holes, which were predicted for the first time by his own equations, until his death in 1955",
@@ -64,7 +65,6 @@ async def sciencefact_command(interaction: discord.Interaction):
         "Funfact : The ancient Roman Aqua Virgo aqueduct, built in 19 B.C., still brings water to Rome today.",
         "Funfact : Elephants, parrots, dolphins and marmosets direct distinct vocalizations at specific individuals — a behavior that might suggest they give each other names.",
         "Funfact : All five nucleobases of DNA and RNA, along with 14 of the 20 amino acids used by living organisms, have been found on asteroids.",
-        "Science is Fun! Try To learn it! and do not forget! A_Zip is always on science olympyc- I MEAN Go learn Science to be Smart! : P",
     ]
     await interaction.response.send_message(random.choice(facts))
 
@@ -101,7 +101,17 @@ async def creatorfact_command(interaction: discord.Interaction):
         "Zippy is a psycho",
         "Zippy hates meeting stranger! ew, ew, ew!!!",
         "Zippy likes helping!",
-        "Zippy always dreamed on they sleep that they met flamefrags and get his signature!!"
+        "Zippy always dreamed on they sleep that they met flamefrags and get his signature!!",
+        "Zippy can do almost everything! they were just lazy :P",
+        "Zippy is 100% wrath. they looked like they were fine.. but behind.. uh..",
+        "BECAREFUL OF ZIPPY- A-.. HEL-.. Hello my friend! zippy is So so kind!!",
+        "Zippy = IM_lagging!",
+        "Zippy first game name is Demonic_faw",
+        "Zippy's boss is Demonic_Killer!",
+        "Zippy likes playing chess!",
+        "Zippy is indonesian, but they hates their country.. do not ask..",
+        "Zippy made Floudy to punish me! bad creator >:(",
+        "Zippy birthday is 4/12 !!!"
     ]
     await interaction.response.send_message(random.choice(facts))
 
@@ -198,6 +208,57 @@ async def fandom_command(interaction: discord.Interaction):
         "You already know the deal, Number 75."
     ]
     await interaction.response.send_message(random.choice(facts))
+    
+@client.tree.command(name="ploudyfact", description="Ploudy personal facts! '-'")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
+async def ploudyfact_command(interaction: discord.Interaction):
+    facts = [
+        "Ploudy is trans gender! but prefers he/him!",
+        "Ploudy is 23 years old :D and ploudy's birthday is.. 8/06!",
+        "Ploudy loves dream core! :3",
+        "Many people says Ploudy is childlish! >:(",
+        "Ploudy is canonly from Germany!",
+        "Ploudy full name is Ploudy Finny!",
+        "Ploudy favorite Unstable character is Pestopasta!",
+        "Ploudy evil twin is Floudy!",
+        "Ploudy loves cheesecake! yum yum yum!",
+        "Ploudy favorite color is white and red!",
+        "Ploudy prefers wearing tiara than a crown :0",
+        "Ploudy is a bunny! *insert bunny sound*",
+        "Ploudy likes white tulip :0 its so pretty!",
+        "Ploudy likes white terracota on Minecraft!",
+        "Ploudy can play violin and piano!",
+        "Ploudy is 90% Pride and 10% envy :0!",
+        "Ploudy is 50% charity, 30% patience, and 20% Gratitude!",
+        "Ploudy likes saparata! saparata is :D and Ploudy is :P!",
+        "Ploudy is 173Centimeter height and 68 Kilogram!"
+   ]
+   await interaction.response.send_message(random.choice(facts))
+
+@client.tree.command(name="Comfort", description="some comforting word for you!")
+@app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
+@app_commands.allowed_installs(guilds=True, users=True)
+async def comfort_command(interaction: discord.Interaction):
+    facts = [
+        "You are strong enough to keep your sanity..",
+        "its no use on remembering past, update yourself!",
+        "Stay strong.",
+        "don't try being someone. *Be yourself*",
+        "everyone is better than you, but you are better being yourself.",
+        "don't think about people judgement, they were jealous of you.",
+        "you are born to be happy, so don't try to selfkill.",
+        "never overthink anyone's choice, think about your choice and path of life",
+        "learn to love yourself, before learning to love someone else.",
+        "Think about your ability, don't force yourself to do something to can't.",
+        "if you're not in the mood, tell them.",
+        "no one understand you enough but you.",
+        "pick someone is loyal to you if you do not want to be betrayed",
+        "life is not forever.",
+        "calm yourself..",
+        "never hurt someone.. they might comeback for revenge.."
+  ]
+  await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
     threading.Thread(target=run_web, daemon=True).start()
