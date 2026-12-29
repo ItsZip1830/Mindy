@@ -34,13 +34,13 @@ async def sync_command(interaction: discord.Interaction):
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def hi_command(interaction: discord.Interaction):
-    await interaction.response.send_message("I'm here my fella's!")
+    await interaction.response.send_message("HELLO!! PLOUDY IS HERE!!")
 
 @client.tree.command(name="ploudy", description="Summon Ploudy")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def ploudy_command(interaction: discord.Interaction):
-    await interaction.response.send_message("I'm here my fella's!")
+    await interaction.response.send_message("*insert goofy intro* *hello my buds*")
 
 @client.tree.command(name="sciencefact", description="Share a fun science fact from Ploudy")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
@@ -151,7 +151,7 @@ async def joke_command(interaction: discord.Interaction):
     app_commands.Choice(name="Rock", value="rock"),
     app_commands.Choice(name="Paper", value="paper"),
     app_commands.Choice(name="Scissors", value="scissors")
-])
+    ])
 async def rps_command(interaction: discord.Interaction, choice: app_commands.Choice[str]):
     bot_choice = random.choice(["rock", "paper", "scissors"])
     user_choice = choice.value
@@ -161,6 +161,7 @@ outcome = "You win!"
 else:
 outcome = "I win!"
 await interaction.response.send_message(f"You chose {user_choice}, I chose {bot_choice}. {outcome}")
+
 @client.tree.command(name="roll", description="Roll a dice")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
@@ -170,85 +171,90 @@ await interaction.response.send_message("Please pick at least 2 sides.")
 return
 result = random.randint(1, sides)
 await interaction.response.send_message(f"You rolled a {result} (1-{sides})!")
+
 @client.tree.command(name="roast", description="Send a playful roast to someone")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def roast_command(interaction: discord.Interaction, user: discord.User = None):
 target = user or interaction.user
-roasts = [
-f"{target.mention}, you're the reason the gene pool needs a lifeguard.",
-f"{target.mention}, if I wanted to kill myself I'd climb your ego and jump to your IQ.",
-f"{target.mention}, you bring everyone so much joy... when you leave the room.",
-f"{target.mention}, I'd agree with you, but then we'd both be wrong."
-]
+   roasts = [
+        f"{target.mention}, you're the reason the gene pool needs a lifeguard.",
+        f"{target.mention}, if I wanted to kill myself I'd climb your ego and jump to your IQ.",
+        f"{target.mention}, you bring everyone so much joy... when you leave the room.",
+        f"{target.mention}, I'd agree with you, but then we'd both be wrong."
+   ]
 await interaction.response.send_message(random.choice(roasts))
+
 @client.tree.command(name="fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
-async def fandom_command(interaction: discord.Interaction):
-facts = [
-"Hello! i'm verity. your personal Helper friend! ask me anything, i Know everything!",
-"Who shines brighter than the Sun? It's Dandy! It’s Dandy! Hey!",
-"The Unstable SMP is the Biggest Hardcore Minecraft Server in the world, with tens of thousands of players online at any given moment. However, on Unstable, you only have one life.",
-"I know imitation is the best form of flattery, but uh-… whatever, put down a sentry here.",
-"I need Iron blocks! i'm out of bricks-... I don't wanna serounded by lava!",
-"Tell me, tell me, please Is this what I think or is it just me? Don't wake me up from this sweet little dream Where we'll be together, forever We're never gonna be apart!",
-"Can't wait to meet you! to join the animatronic family!",
-"Insert epic opening Boboiboy galax- nah, my creator known better than embarras themself!",
-"Avery, whats in your inventory?",
-"an Imperfectness..? i'm trying, I'M TRYING, I'M TRYING! - do not ask '-'",
-"My little Pony, My little pony. AaaAaaAaaA~~~",
-"You already know the deal, Number 75."
-]
+async def fandom_command(interaction: discord.Interaction)
+   facts = [
+        "Hello! i'm verity. your personal Helper friend! ask me anything, i Know everything!",
+        "Who shines brighter than the Sun? It's Dandy! It’s Dandy! Hey!",
+        "The Unstable SMP is the Biggest Hardcore Minecraft Server in the world, with tens of thousands of players online at any given moment. However, on Unstable, you only have one life.",
+        "I know imitation is the best form of flattery, but uh-… whatever, put down a sentry here.",
+        "I need Iron blocks! i'm out of bricks-... I don't wanna serounded by lava!",
+        "Tell me, tell me, please Is this what I think or is it just me? Don't wake me up from this sweet little dream Where we'll be together, forever We're never gonna be apart!",
+        "Can't wait to meet you! to join the animatronic family!",
+        "Insert epic opening Boboiboy galax- nah, my creator known better than embarras themself!",
+        "Avery, whats in your inventory?",
+        "an Imperfectness..? i'm trying, I'M TRYING, I'M TRYING! - do not ask '-'",
+        "My little Pony, My little pony. AaaAaaAaaA~~~",
+        "You already know the deal, Number 75."
+   ]
 await interaction.response.send_message(random.choice(facts))
+
 @client.tree.command(name="ploudyfact", description="Ploudy personal facts! '-'")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def ploudyfact_command(interaction: discord.Interaction):
-facts = [
-"Ploudy is trans gender! but prefers he/him!",
-"Ploudy is 23 years old :D and ploudy's birthday is.. 8/06!",
-"Ploudy loves dream core! :3",
-"Many people says Ploudy is childlish! >:(",
-"Ploudy is canonly from Germany!",
-"Ploudy full name is Ploudy Finny!",
-"Ploudy favorite Unstable character is Pestopasta!",
-"Ploudy evil twin is Floudy!",
-"Ploudy loves cheesecake! yum yum yum!",
-"Ploudy favorite color is white and red!",
-"Ploudy prefers wearing tiara than a crown :0",
-"Ploudy is a bunny! insert bunny sound",
-"Ploudy likes white tulip :0 its so pretty!",
-"Ploudy likes white terracota on Minecraft!",
-"Ploudy can play violin and piano!",
-"Ploudy is 90% Pride and 10% envy :0!",
-"Ploudy is 50% charity, 30% patience, and 20% Gratitude!",
-"Ploudy likes saparata! saparata is :D and Ploudy is :P!",
-"Ploudy is 173Centimeter height and 68 Kilogram!"
-]
+   facts = [
+        "Ploudy is trans gender! but prefers he/him!",
+        "Ploudy is 23 years old :D and ploudy's birthday is.. 8/06!",
+        "Ploudy loves dream core! :3",
+        "Many people says Ploudy is childlish! >:(",
+        "Ploudy is canonly from Germany!",
+        "Ploudy full name is Ploudy Finny!",
+        "Ploudy favorite Unstable character is Pestopasta!",
+        "Ploudy evil twin is Floudy!",
+        "Ploudy loves cheesecake! yum yum yum!",
+        "Ploudy favorite color is white and red!",
+        "Ploudy prefers wearing tiara than a crown :0",
+        "Ploudy is a bunny! insert bunny sound",
+        "Ploudy likes white tulip :0 its so pretty!",
+        "Ploudy likes white terracota on Minecraft!",
+        "Ploudy can play violin and piano!",
+        "Ploudy is 90% Pride and 10% envy :0!",
+        "Ploudy is 50% charity, 30% patience, and 20% Gratitude!",
+        "Ploudy likes saparata! saparata is :D and Ploudy is :P!",
+        "Ploudy is 173Centimeter height and 68 Kilogram!"
+   ]
 await interaction.response.send_message(random.choice(facts))
+
 @client.tree.command(name="comfort", description="some comforting word for you!")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def comfort_command(interaction: discord.Interaction):
-facts = [
-"You are strong enough to keep your sanity..",
-"its no use on remembering past, update yourself!",
-"Stay strong.",
-"don't try being someone. Be yourself",
-"everyone is better than you, but you are better being yourself.",
-"don't think about people judgement, they were jealous of you.",
-"you are born to be happy, so don't try to selfkill.",
-"never overthink anyone's choice, think about your choice and path of life",
-"learn to love yourself, before learning to love someone else.",
-"Think about your ability, don't force yourself to do something to can't.",
-"if you're not in the mood, tell them.",
-"no one understand you enough but you.",
-"pick someone is loyal to you if you do not want to be betrayed",
-"life is not forever.",
-"calm yourself..",
-"never hurt someone.. they might comeback for revenge.."
-]
+   facts = [
+        "You are strong enough to keep your sanity..",
+        "its no use on remembering past, update yourself!",
+        "Stay strong.",
+        "don't try being someone. Be yourself",
+        "everyone is better than you, but you are better being yourself.",
+        "don't think about people judgement, they were jealous of you.",
+        "you are born to be happy, so don't try to selfkill.",
+        "never overthink anyone's choice, think about your choice and path of life",
+        "learn to love yourself, before learning to love someone else.",
+        "Think about your ability, don't force yourself to do something to can't.",
+        "if you're not in the mood, tell them.",
+        "no one understand you enough but you.",
+        "pick someone is loyal to you if you do not want to be betrayed",
+        "life is not forever.",
+        "calm yourself..",
+        "never hurt someone.. they might comeback for revenge.."
+   ]
 await interaction.response.send_message(random.choice(facts))
+
 if name == "main":
 client.run(os.environ.get("DISCORD_TOKEN"))
