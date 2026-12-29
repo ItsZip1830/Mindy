@@ -183,7 +183,7 @@ target = user or interaction.user
         f"{target.mention}, you bring everyone so much joy... when you leave the room.",
         f"{target.mention}, I'd agree with you, but then we'd both be wrong."
    ]
-await interaction.response.send_message(random.choice(roasts))
+   await interaction.response.send_message(random.choice(roasts))
 
 @client.tree.command(name="fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
@@ -203,7 +203,7 @@ async def fandom_command(interaction: discord.Interaction)
         "My little Pony, My little pony. AaaAaaAaaA~~~",
         "You already know the deal, Number 75."
    ]
-await interaction.response.send_message(random.choice(facts))
+   await interaction.response.send_message(random.choice(facts))
 
 @client.tree.command(name="ploudyfact", description="Ploudy personal facts! '-'")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
@@ -230,7 +230,7 @@ async def ploudyfact_command(interaction: discord.Interaction):
         "Ploudy likes saparata! saparata is :D and Ploudy is :P!",
         "Ploudy is 173Centimeter height and 68 Kilogram!"
    ]
-await interaction.response.send_message(random.choice(facts))
+   await interaction.response.send_message(random.choice(facts))
 
 @client.tree.command(name="comfort", description="some comforting word for you!")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
@@ -254,7 +254,7 @@ async def comfort_command(interaction: discord.Interaction):
         "calm yourself..",
         "never hurt someone.. they might comeback for revenge.."
    ]
-await interaction.response.send_message(random.choice(facts))
+   await interaction.response.send_message(random.choice(facts))
 
-if name == "main":
-client.run(os.environ.get("DISCORD_TOKEN"))
+if __name__ == "__main__":
+    client.run(os.environ.get("DISCORD_TOKEN"))
