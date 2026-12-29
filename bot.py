@@ -188,8 +188,8 @@ async def roast_command(interaction: discord.Interaction, user: discord.User = N
         f"{target.mention}, I'd agree with you, but then we'd both be wrong."
     ]
     await interaction.response.send_message(random.choice(roasts))
-
-@client.tree.command(name="Fandom", description="i mean.. its a.. fandom?")
+    
+@client.tree.command(name="fandom", description="i mean.. its a.. fandom?")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def fandom_command(interaction: discord.Interaction):
@@ -208,7 +208,7 @@ async def fandom_command(interaction: discord.Interaction):
         "You already know the deal, Number 75."
     ]
     await interaction.response.send_message(random.choice(facts))
-    
+
 @client.tree.command(name="ploudyfact", description="Ploudy personal facts! '-'")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
@@ -233,10 +233,10 @@ async def ploudyfact_command(interaction: discord.Interaction):
         "Ploudy is 50% charity, 30% patience, and 20% Gratitude!",
         "Ploudy likes saparata! saparata is :D and Ploudy is :P!",
         "Ploudy is 173Centimeter height and 68 Kilogram!"
-   ]
-   await interaction.response.send_message(random.choice(facts))
+    ]
+    await interaction.response.send_message(random.choice(facts))
 
-@client.tree.command(name="Comfort", description="some comforting word for you!")
+@client.tree.command(name="comfort", description="some comforting word for you!")
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 @app_commands.allowed_installs(guilds=True, users=True)
 async def comfort_command(interaction: discord.Interaction):
@@ -257,8 +257,8 @@ async def comfort_command(interaction: discord.Interaction):
         "life is not forever.",
         "calm yourself..",
         "never hurt someone.. they might comeback for revenge.."
-   ]
-   await interaction.response.send_message(random.choice(facts))
+    ]
+    await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
     threading.Thread(target=run_web, daemon=True).start()
