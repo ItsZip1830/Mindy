@@ -218,7 +218,7 @@ async def ploudyfact_command(interaction: discord.Interaction):
         "Ploudy loves dream core! :3",
         "Many people says Ploudy is childlish! >:(",
         "Ploudy is canonly from Germany!",
-        "Ploudy full name is Ploudy Finny!",
+        "Ploudy full name is Ploudy Waffery nny!",
         "Ploudy favorite Unstable character is Pestopasta!",
         "Ploudy evil twin is Floudy!",
         "Ploudy loves cheesecake! yum yum yum!",
