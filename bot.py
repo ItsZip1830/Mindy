@@ -257,8 +257,8 @@ async def comfort_command(interaction: discord.Interaction):
         "life is not forever.",
         "calm yourself..",
         "never hurt someone.. they might comeback for revenge.."
-  ]
-  await interaction.response.send_message(random.choice(facts))
+   ]
+   await interaction.response.send_message(random.choice(facts))
 
 if __name__ == "__main__":
     threading.Thread(target=run_web, daemon=True).start()
